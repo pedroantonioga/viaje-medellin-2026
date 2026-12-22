@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Viaje a Medellín</title>
+  <meta name="claude:search" content="Itinerario de viaje a Medellín y el Oriente antioqueño, del viernes 25 al jueves 31 de diciembre. Muestra las actividades de cada día con foto, hora, enlace a Google Maps y tiempo estimado de llegada en minutos. Incluye el módulo Mi hospedaje, con la dirección, un mapa y la ruta para volver. Se puede buscar, filtrar y marcar lo que ya se hizo. Diseño claro, de tarjetas con fotos, pensado para el celular.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Itinerario día por día, del viernes 25 al jueves 31 de diciembre">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icono-192.png">
+  <link rel="apple-touch-icon" href="img/icono-192.png">
+  <link rel="stylesheet" href="estilos.css?v=4">
+</head>
+<body>
+  <!-- Íconos de línea, 24 × 24 -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-todo" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-llegada" viewBox="0 0 24 24"><path d="M3 20.5h18M4 8l2.2.6 1.6 2.6 4 1.1L10 4.5l2.3.6 5 8.7 2.6.7c1.200.3 1.900 1.300 1.600 2.300-.2.800-1.100 1.200-2.100.9L6.300 14.100 4 8Z"/></symbol>
+      <symbol id="i-ciencia" viewBox="0 0 24 24"><path d="M3 12c2.700-4 6-6 9.500-6 3 0 5.200 1.500 6.700 3.600L22 7v10l-2.800-2.600C17.700 16.500 15.500 18 12.500 18 9 18 5.700 16 3 12Z"/><circle cx="8.500" cy="11" r=".8" fill="currentColor"/><path d="M13 9.500c1 1.700 1 3.300 0 5"/></symbol>
+      <symbol id="i-barco" viewBox="0 0 24 24"><path d="M4 14h16l-2.300 4.500H6.300L4 14ZM12 14V3.500l6 8h-6M10 6.500 6 11.500h4M3 21c1.500 0 1.500-.8 3-.8s1.500.8 3 .8 1.500-.8 3-.8 1.500.8 3 .8 1.500-.8 3-.8 1.500.8 3 .8"/></symbol>
+      <symbol id="i-cable" viewBox="0 0 24 24"><path d="M2.500 7.500 21.500 3M12 5.300V10M6.500 10h11a1.500 1.500 0 0 1 1.500 1.500V17a3.500 3.500 0 0 1-3.500 3.500h-7A3.500 3.500 0 0 1 5 17v-5.500A1.500 1.500 0 0 1 6.500 10ZM5 15.500h14M12 10v5.500"/></symbol>
+      <symbol id="i-animales" viewBox="0 0 24 24"><ellipse cx="6" cy="11" rx="1.700" ry="2.200"/><ellipse cx="9.700" cy="6.500" rx="1.700" ry="2.300"/><ellipse cx="14.300" cy="6.500" rx="1.700" ry="2.300"/><ellipse cx="18" cy="11" rx="1.700" ry="2.200"/><path d="M12 11.500c-2.500 0-5 3-5 5.500 0 1.600 1.200 2.500 2.500 2.500 1 0 1.500-.5 2.500-.5s1.500.5 2.500.5c1.300 0 2.500-.9 2.500-2.500 0-2.500-2.500-5.500-5-5.500Z"/></symbol>
+      <symbol id="i-pueblo" viewBox="0 0 24 24"><path d="M12 2v4M10.500 3.500h3M7.500 20.500V11L12 6.500l4.500 4.500v9.500M3 20.500v-6l4.500-2M21 20.500v-6l-4.500-2M2 20.500h20M10.500 20.500V17a1.500 1.500 0 0 1 3 0v3.500"/><circle cx="12" cy="11.800" r="1.200"/></symbol>
+      <symbol id="i-salida" viewBox="0 0 24 24"><path d="M3 20.500h18M2.500 11.500l1.900-.9 2.700 1.500 3.800-1.800L6 4.900l2.200-1L16 8l2.700-1.200c1.100-.5 2.200-.2 2.600.7.4.800-.1 1.800-1.100 2.200L6.500 16l-4-4.500Z"/></symbol>
+      <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m20.500 20.500-5.300-5.300"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.500c4.500-4.700 7-8.200 7-11.500a7 7 0 1 0-14 0c0 3.300 2.500 6.800 7 11.500Z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+      <symbol id="i-gps" viewBox="0 0 24 24"><path d="M21 3 3 10.500l7.500 3L13.500 21 21 3Z"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500"/><circle cx="12" cy="7.700" r=".9" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.700 4.700L19 7.500"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M5.500 5.500l13 13M18.500 5.500l-13 13"/></symbol>
+      <symbol id="i-izq" viewBox="0 0 24 24"><path d="m14.500 5-7 7 7 7"/></symbol>
+      <symbol id="i-der" viewBox="0 0 24 24"><path d="m9.500 5 7 7-7 7"/></symbol>
+      <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M4 12h16M13.500 5.500 20 12l-6.500 6.500"/></symbol>
+      <symbol id="i-carro" viewBox="0 0 24 24"><path d="M4 17v-4.500l2-5A2 2 0 0 1 7.900 6h8.200A2 2 0 0 1 18 7.500l2 5V17M4 12.500h16M3.500 17h17M5.500 17v2M18.500 17v2"/><circle cx="7.500" cy="14.800" r=".6" fill="currentColor"/><circle cx="16.500" cy="14.800" r=".6" fill="currentColor"/></symbol>
+      <symbol id="i-metro" viewBox="0 0 24 24"><rect x="5" y="3.500" width="14" height="14" rx="3"/><path d="M5 11.500h14M8 21l1.500-3.500M16 21l-1.500-3.500"/><circle cx="8.700" cy="14.500" r=".7" fill="currentColor"/><circle cx="15.300" cy="14.500" r=".7" fill="currentColor"/></symbol>
+      <symbol id="i-pie" viewBox="0 0 24 24"><circle cx="13" cy="4" r="1.700"/><path d="M12.500 8 9 10v3.500M12.500 8l1.200 5.500L17 21M12.500 8l2.300 3.200 3 1M13.200 13.500 10.500 16l-2.700 5"/></symbol>
+      <symbol id="i-aviso" viewBox="0 0 24 24"><path d="M12 4 2.800 20h18.400L12 4ZM12 10v5"/><circle cx="12" cy="17.300" r=".8" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-casa" viewBox="0 0 24 24"><path d="M3.500 11 12 3.800l8.500 7.200M5.500 9.500v10.700h13V9.500M10 20.200v-5.700h4v5.700"/></symbol>
+      <symbol id="i-abajo" viewBox="0 0 24 24"><path d="m5 9.500 7 7 7-7"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="barra">
+    <a class="marca" href="#todo" aria-label="Viaje a Medellín, ver todo el viaje">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1.500C9 1.500 4 6.700 4 13.200 4 20 10 25.500 16 30.500c6-5 12-10.500 12-17.300C28 6.700 23 1.500 16 1.500Z" fill="#ff385c"/><path d="m8.500 17.500 5-7.500 3 4.300 2-2.600 5 5.800Z" fill="#fff"/></svg>
+      <span>Medellín<small>Viernes 25 a jueves 31 de diciembre</small></span>
+    </a>
+    <form class="capsula" role="search" id="buscador">
+      <label class="campo"><b>Buscar</b><input id="q" type="search" placeholder="Lugar, hora o comida" autocomplete="off" enterkeyhint="search"></label>
+      <button type="button" class="campo fijo" data-ir="todo"><b>Cuándo</b><span>Vie 25 a jue 31 de dic</span></button>
+      <button type="button" class="campo fijo" data-ir="hospedaje"><b>Mi hospedaje</b><span>Cra 77A # 32BB-24</span></button>
+      <button class="lupa" aria-label="Buscar"><svg class="i"><use href="#i-buscar"/></svg></button>
+    </form>
+    <button class="redondo" data-info aria-label="Información útil"><svg class="i"><use href="#i-info"/></svg></button>
+  </header>
+
+  <nav class="dias" id="dias" aria-label="Días del viaje"></nav>
+
+  <main id="contenido"></main>
+
+  <footer class="pie" id="info">
+    <h2>Información útil</h2>
+    <div id="infoLista"></div>
+    <p class="creditos"><b id="actualizado"></b><br>Los tiempos son estimados y no incluyen el tráfico del momento. Rutas de OpenStreetMap y OSRM. <button class="enlace" id="verCreditos">Créditos de las fotos</button></p>
+  </footer>
+
+  <a class="flota" href="#hospedaje"><svg class="i"><use href="#i-casa"/></svg>Mi hospedaje</a>
+
+  <dialog id="hoja" aria-label="Detalle"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="datos.js?v=4"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>
